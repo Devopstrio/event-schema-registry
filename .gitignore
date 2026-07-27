@@ -1,0 +1,15 @@
+# Compiled Go binaries
+schema-reg
+*.exe
+*.dll
+*.so
+bin/
+
+# Test output & logs
+*.out
+*.log
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
